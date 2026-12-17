@@ -27,9 +27,8 @@
 
 
 
-<!-- Case study link placeholder: attach the Providus blog link once published
-<p align="center"><a href="#">Read the case study on the Providus website</a></p>
--->
+
+<p align="center"><a href="https://providus.ai/case-studies/reconai">Read the case study on the Providus website</a></p>
 
 ## Table of Contents
 
