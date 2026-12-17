@@ -23,7 +23,7 @@
 </p>
 
 
-<video src="https://github.com/user-attachments/assets/0d5724bd-fab5-41d3-b0fe-79defb4847af" autoplay muted loop playsinline controls width="100%"></video>
+https://github.com/user-attachments/assets/0d5724bd-fab5-41d3-b0fe-79defb4847af
 
 
 
